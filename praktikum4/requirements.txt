@@ -1,0 +1,5 @@
+# pytest = alat untuk menjalankan test
+pytest==9.0.1
+
+# coverage = alat untuk melihat berapa persen kode yang berhasil
+coverage==7.12.0
